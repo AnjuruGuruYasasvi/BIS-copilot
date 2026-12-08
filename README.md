@@ -1,11 +1,34 @@
-<div align="center">
+# BIS MITRA
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+AI-powered predictive compliance assistant for the Bureau of Indian Standards (BIS), covering CRS and ISI standard discovery, test report gap analysis, Manakonline filing roadmaps, QCO tracking, and RAG-powered regulatory intelligence.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, Motion, Lucide React
+- **Backend:** Node.js, Express 4, SQLite (`better-sqlite3`), JWT (`jsonwebtoken`), `bcryptjs`, `multer`, `adm-zip`
+- **AI / RAG:** `@google/genai` (`gemini-4-hydrogen`) grounded against BIS standards & QCO tables in SQLite
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Setup
 
-</div>
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Configure environment variables by copying `.env.example` to `.env`:
+   ```bash
+   cp .env.example .env
+   ```
+   Set `GEMINI_API_KEY` in `.env` for live BIS Copilot queries and custom uploaded test report analysis.
+3. Start the full-stack server (port 3000):
+   ```bash
+   npm run dev
+   ```
+4. Run automated backend & UI verification tests:
+   ```bash
+   npm test
+   ```
+5. Build for production:
+   ```bash
+   npm run build
+   npm start
+   ```
